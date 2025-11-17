@@ -1,0 +1,60 @@
+ /* ------------------- NAVBAR ------------------- */
+ .navbar {
+     background: rgba(30, 60, 114, 0.85);
+     transition: background 0.4s ease, padding 0.3s ease;
+     padding: 0.8rem 4rem;
+     margin-bottom: 20px;
+     
+ }
+
+ .navbar.scrolled {
+     background: linear-gradient(90deg, #141e30, #243b55);
+     padding: 0.5rem 1rem;
+ }
+
+ .navbar-brand{
+    padding-left: 2rem; 
+ }
+ .navbar-brand img {
+     height: 52px;
+ }
+
+ .navbar-nav .nav-link {
+     color: #fff !important;
+     font-weight: 500;
+     padding: 12px 18px !important;
+     font-size: 16px;
+     transition: 0.3s;
+ }
+
+ .navbar-nav .nav-link:hover {
+     color: #ffd700 !important;
+     transform: translateY(-2px);
+ }
+
+
+ /* ------------------- FOOTER ------------------- */
+ footer {
+     background: #111827;
+ }
+
+ .footer-icon {
+     font-size: 22px;
+     margin-right: 12px;
+     color: #fff;
+     transition: 0.3s;
+ }
+
+ .footer-icon:hover {
+     color: #ffd700;
+ }
+
+ .footer-link {
+     color: #d1d5db;
+     text-decoration: none;
+     transition: 0.3s;
+ }
+
+ .footer-link:hover {
+     color: #ffd700;
+ }
